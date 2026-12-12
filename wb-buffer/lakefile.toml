@@ -1,0 +1,10 @@
+name = "wb-buffer"
+version = "0.1.0"
+defaultTargets = ["WBBuffer", "checker"]
+
+[[lean_lib]]
+name = "WBBuffer"
+
+[[lean_exe]]
+name = "checker"
+root = "WBBuffer.Checker"
